@@ -4,6 +4,7 @@ Activity堆栈记录、使用ArrayDeque作为数据存储器，并利用ContentP
 
 ## API
 
+- initMultiPrecess
 - setActivityDequeDelegate
 - getArrayDeque
 - getTopActivity
